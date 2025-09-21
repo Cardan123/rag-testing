@@ -1,0 +1,31 @@
+# Core dependencies
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+chromadb==0.4.22
+tiktoken==0.5.2
+
+# Evaluation frameworks
+ragas==0.1.0
+deepeval==0.20.90
+
+# OpenAI
+openai==1.6.1
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+tqdm==4.66.1
+
+# Document processing
+pypdf==3.17.4
+unstructured==0.11.6
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
